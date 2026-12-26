@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: A joint gate-count and depth threshold for QParity refutations
+  description: >-
+    Consider ordinary Q-resolution on n-input QParity, with up to k
+    early acyclic Boolean gates of fan-in at most two and depth h.
+    With m the maximum of 1, n minus k, and the ceiling of n over 2 to
+    the power h, every refutation uses at least 2 to the power m/3
+    universal reductions. This holds with additional acyclic late
+    definitions. A balanced early XOR forest yields a checked refutation
+    using at most 2 to the power m reductions and at most 36n plus
+    five times 2 to the power m charged lines, with zero extra late gates.
+    Every defining clause contributes to the charge.
+  authors: [Bo Cowgill]
+  responsible_maintainers: [Bo Cowgill]
+  license: Apache-2.0
+classification:
+  arxiv: [cs.CC, cs.LO, cs.DM, math.CO]
+sources:
+  - title: A matching gate-budget and depth threshold for QParity
+    authors: [Bo Cowgill]
+    type: original-proof
+    relationship: other
+    location: research-note.md and the W005 source in source-provenance.json
+  - title: Proof Complexity of Resolution-Based QBF Calculi
+    authors: [Olaf Beyersdorff, Leroy Chew, Mikoláš Janota]
+    id: https://doi.org/10.4230/LIPIcs.STACS.2015.76
+    type: paper
+    relationship: background
+    location: Section 2 Figure 2 and Section 4 after Lemma 12
+    note: Ordinary Q-resolution rules and original late parity chain.
+  - title: Extension Variables in QBF Resolution
+    authors: [Olaf Beyersdorff, Leroy Chew, Mikoláš Janota]
+    id: https://eccc.weizmann.ac.il/report/2016/005/
+    type: paper
+    relationship: background
+    location: Theorems 3, 6, and 8
+    note: Prior endpoint separation, early prefix-XOR proofs, and decision-list strategy extraction.
+  - title: Satisfiability Coding Lemma
+    authors: [Ramamohan Paturi, Pavel Pudlák, Francis Zane]
+    id: https://cseweb.ucsd.edu/~paturi/myPapers/pubs/PaturiPudlakZane_1999_cjtcs.pdf
+    type: paper
+    relationship: background
+    location: Satisfiability coding lemma
+    note: Source of the random-order coding argument, applied here within ordered first-match cells.
+related_formalizations:
+  - id: https://github.com/bocowgill-collaborations/chess-perfect-play
+    relationship: builds-on
+    note: Ports and adapts the W004 ordinary Q-resolution checker and rule lemmas, listed with file hashes in source-provenance.json. The threshold-specific proofs are in this development.
+  - id: https://www.cslib.io/cslib-frontier/CslibFrontier/Logics/Propositional/QBF/QResolution/XORBounds.html
+    relationship: independent
+    note: Prior Lean proof of unextended QParity hardness in QU-Resolution, along with QDotProduct hardness. The charged static gate model and its upper construction are separate.
+status:
+  scope: >-
+    Exact reduction and charged-line bounds for the single-universal QParity family
+    with static charged definitions. The upper witness uses the original late
+    prefix-XOR chain. Compact binary size and checker running time are outside
+    the compared declarations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: QParity.encoded_lower
+      file: QParity/Encoding.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: QParity.encoded_charged_lower
+      file: QParity/Charging.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: QParity.balanced_upper
+      file: QParity/ThresholdUpper.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Codex was used to formalize the theorem in Lean and verify the standalone development.
+fidelity:
+  divergences: >-
+    The lower theorem admits arbitrary deterministic acyclic late Boolean
+    gates, which include the XOR helpers in the paper. It states the exponential
+    lower bound using an integer cube of the reduction or charged line count.
+    The upper proof performs direct exact interval resolutions, with a separate
+    first-leaf case and explicit constant 36 for the linear term.
+review:
+  status: author-reviewed
+  reviewers:
+    - Bo Cowgill (responsible author and maintainer)
+    - OpenAI Codex (local verification)
+  notes: >-
+    Bo Cowgill confirmed that he reviewed the standalone result and is its
+    responsible author and maintainer. Local verification is recorded in
+    verification/REPORT.md.

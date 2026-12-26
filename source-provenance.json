@@ -1,0 +1,109 @@
+{
+  "origin_repository": "https://github.com/bocowgill-collaborations/chess-perfect-play",
+  "workspace_head": "5c8e658bc8bd12392a3bbfa9a97540fc0d94ca6d",
+  "paper_scope": "Historical W005 paper proof and its scoped research review. The hashes identify local artifacts, including files outside the tracked public snapshot.",
+  "paper_sources": [
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-locality-depth/qparity-threshold.md",
+      "sha256": "665e498ce8c1f35f0ae5ff449326946120dbf931cbab415171f634ec56584315"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-locality-depth/locality-proof.md",
+      "sha256": "47d1c6c3418f5ea89509b0e181f8b060e579e15100f13f3c96471fa0a8a91cd9"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-locality-depth/review.md",
+      "sha256": "7b1a7ebb19b319c0bb2d6b69811cbeda27439daba58ab03d8d95b6f265757ecc"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-locality-depth/novelty-audit.md",
+      "sha256": "ace7e87207d93c97cdc023cc09b8a56e1e29057907d03644025deaa7190b8cb8"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-locality-depth/handoff.md",
+      "sha256": "f0dc975df6281f48e191df0fee8bb3572dbc51053045eef3a9d0b90a54a3e0c5"
+    }
+  ],
+  "ported_modules": [
+    {
+      "standalone_path": "QParity/ProofSystems.lean",
+      "source_path": "ChessPerfectPlay/ProofSystems/Basic.lean",
+      "source_sha256": "c29c8c2531c1fd7ab3821f9b7ffb5ad267115899b4ac311df0d8f72446256506",
+      "last_commit_touching_source_path": "e3bbbd63d2c97f7ead802ebc92bc58a839f28ece"
+    },
+    {
+      "standalone_path": "QParity/Syntax.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Syntax.lean",
+      "source_sha256": "83590bc54902963d73ad7a8cba60f8c083eb5beae40958d2508966ae0dfbd1f6",
+      "last_commit_touching_source_path": "07d4de06834186db139f2b04c99e2ee779c1b729"
+    },
+    {
+      "standalone_path": "QParity/Semantics.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Semantics.lean",
+      "source_sha256": "e2c500867e434a0f6cbe0cfe2843f25f555e464b7bab17fcda6f8a4b0cab2834",
+      "last_commit_touching_source_path": "07d4de06834186db139f2b04c99e2ee779c1b729"
+    },
+    {
+      "standalone_path": "QParity/Checker.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Checker.lean",
+      "source_sha256": "7f1f3835e0b37a46b12d22ccbacac7c31d4c36218a31d82b4314355c6bac1439",
+      "last_commit_touching_source_path": "07d4de06834186db139f2b04c99e2ee779c1b729"
+    },
+    {
+      "standalone_path": "QParity/Soundness.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Soundness.lean",
+      "source_sha256": "b3fc370ecd3105eccb5331d672f259f725e82d95c67418a366259884661b8ddc",
+      "last_commit_touching_source_path": "07d4de06834186db139f2b04c99e2ee779c1b729"
+    },
+    {
+      "standalone_path": "QParity/Kernel/Composition.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/Composition.lean",
+      "source_sha256": "958c0337a25e0893ef7d04293ee9a2eff30b4b025683cd4305b37b84473fad9b",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    },
+    {
+      "standalone_path": "QParity/Kernel/DecisionProcedure.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/DecisionProcedure.lean",
+      "source_sha256": "dadba50bf17b0ed061fcd86cadba09f30317f8d60a52e7b22309e6c401ca87eb",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    },
+    {
+      "standalone_path": "QParity/Kernel/Elimination.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/Elimination.lean",
+      "source_sha256": "76833af8b1b72c9811c8f3e91d42caae7fd58dac33c04ee74aebee043f19e9bb",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    },
+    {
+      "standalone_path": "QParity/Kernel/EmptyClause.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/EmptyClause.lean",
+      "source_sha256": "4e1256a9bb5737bc075b59de3b40a3d2a0ca1ff5eb16dddca36c1d2655e97e9c",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    },
+    {
+      "standalone_path": "QParity/Kernel/Encoding.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/Encoding.lean",
+      "source_sha256": "dd1a32d0c6d8b807eae55ec6f42ceae4a2a74911dab9d4550fd3cb2c68251fc3",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    },
+    {
+      "standalone_path": "QParity/Kernel/Normalization.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/Normalization.lean",
+      "source_sha256": "40b4d721e642d38ba6007f7f03ca4b45d88229835c0714e7b22d39411772b407",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    },
+    {
+      "standalone_path": "QParity/Kernel/RuleConstruction.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/RuleConstruction.lean",
+      "source_sha256": "cb37d1513af9f27744d7a3ec697b4c16553c029c734dcb72daa7542778fa3b6c",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    },
+    {
+      "standalone_path": "QParity/Kernel/Truncation.lean",
+      "source_path": "ChessPerfectPlay/QResolution/Continuation/Truncation.lean",
+      "source_sha256": "50455f80faee3a3a6fe7f3e48e05ae0d81bbe050e0315c476f21f603fcfffb77",
+      "last_commit_touching_source_path": "05d8e04ad165373d53c4593a5d4dacda3e458a80"
+    }
+  ],
+  "source_mapping": "Module headers and imports are adapted for a standalone package. Soundness exports its resolution lemma to extraction. The Checker also hosts the exact reduction count. Truncation imports only the composition helpers it needs. See novelty-audit.md for primary sources.",
+  "theorem_dependency": "W004 checker and W005 paper proof feed prospective PR10/PR11 research, with no chess-root edge."
+}

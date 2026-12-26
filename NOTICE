@@ -1,0 +1,7 @@
+Copyright Bo Cowgill
+
+This package includes adapted Lean declarations from the
+chess-perfect-play project, including its ordinary Q-resolution checker
+and proof-system interfaces. See source-provenance.json for exact
+source paths and SHA-256 hashes, and novelty-audit.md for the mathematical
+sources and prior formalizations.
