@@ -1,3 +1,5 @@
+module
+
 import Solution
 import QParity.TwoInputs
 

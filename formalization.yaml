@@ -16,7 +16,7 @@ project:
   responsible_maintainers: [Bo Cowgill]
   license: Apache-2.0
 classification:
-  arxiv: [cs.CC, cs.LO, cs.DM, math.CO]
+  arxiv: [cs.CC, cs.LO, cs.DM, math.CO, econ.TH]
 sources:
   - title: A matching gate-budget and depth threshold for QParity
     authors: [Bo Cowgill]

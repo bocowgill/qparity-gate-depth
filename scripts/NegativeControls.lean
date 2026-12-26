@@ -1,4 +1,7 @@
+module
+
 import QParity
+meta import QParity
 
 open ChessPerfectPlay.QResolution
 
