@@ -38,8 +38,8 @@ lake env lean scripts/Audit.lean
 lake comparator --config comparator.json
 ```
 
-The [Challenge](Challenge.lean) imports the definitions used by the
-statements. The [Solution](Solution.lean) imports the development proving
+The [Challenge](Challenge.lean) contains the definitions and statements
+needed to compile it independently. The [Solution](Solution.lean) imports the development proving
 them. The proof files are independent of the generated finite fixtures.
 See the [verification report](verification/REPORT.md) for the local
 comparison method and the [source audit](novelty-audit.md) for prior work

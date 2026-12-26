@@ -1,20 +1,11 @@
 Local working directory: $COMPARATOR_TEMP
-✔ [9073/9082] Built QParity.Kernel.Truncation (5.8s)
-✔ [9074/9082] Built QParity.Ledger (2.4s)
-✔ [9075/9082] Built QParity.GuardUpper (3.9s)
-✔ [9076/9082] Built QParity.BridgeUpper (8.0s)
-✔ [9077/9082] Built QParity.ForestSyntax (3.8s)
-✔ [9078/9082] Built QParity.ForestProof (2.0s)
-✔ [9079/9082] Built QParity.FinishUpper (3.4s)
-✔ [9080/9082] Built QParity.ThresholdUpper (2.5s)
-✔ [9081/9082] Built Solution (2.1s)
 Build completed successfully (9082 jobs).
-⚠ [9062/9063] Replayed Challenge
-warning: Challenge.lean:15:8: declaration uses `sorry`
-warning: Challenge.lean:22:8: declaration uses `sorry`
-warning: Challenge.lean:29:8: declaration uses `sorry`
-Build completed successfully (9063 jobs).
-a99f7c5c4630305d7028403c6093db43b83f895f80ed76e9e976ec41194499bd  $COMPARATOR_TEMP/challenge.ndjson
+⚠ [9047/9048] Built Challenge (4.0s)
+warning: Challenge.lean:296:8: declaration uses `sorry`
+warning: Challenge.lean:303:8: declaration uses `sorry`
+warning: Challenge.lean:310:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+755e43653f8c606456085cbc8d34e67c7e47c5639bd43f2d7593c74f1727dfe8  $COMPARATOR_TEMP/challenge.ndjson
 6cebb9a190127d4b80d1a7133f61bd99458814776fedd08b6b8ae312ca9f0900  $COMPARATOR_TEMP/solution.ndjson
 WARNING: Sandbox disabled, this run is not trustworthy.
 Running con-ron kernel on solution
@@ -25,4 +16,4 @@ nanoda kernel accepts the solution
 Running Lean default kernel on solution
 Lean default kernel accepts the solution
 Your solution is okay!
-bash scripts/verify-comparator.sh --local-exports  98.93s user 29.17s system 123% cpu 1:43.40 total
+bash scripts/verify-comparator.sh --local-exports  64.89s user 23.81s system 135% cpu 1:05.51 total

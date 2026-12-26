@@ -1,9 +1,10 @@
 # Local verification
 
-The three compared statements are defined in [Challenge.lean](../Challenge.lean).
-[Problem.lean](../QParity/Problem.lean) supplies the circuit, prefix-CNF,
-threshold and charge definitions to both modules. [Solution.lean](../Solution.lean)
-imports the formal proofs. The Challenge has one deliberate placeholder per
+The three compared statements and their definitions are in
+[Challenge.lean](../Challenge.lean). The Challenge can be compiled with only
+the pinned external libraries. [Problem.lean](../QParity/Problem.lean)
+supplies the corresponding definitions to the development, and
+[Solution.lean](../Solution.lean) imports the formal proofs. The Challenge has one deliberate placeholder per
 compared declaration. The solution has no unresolved proofs.
 
 ## Results
@@ -38,8 +39,11 @@ macOS check used trusted locally built exports and ran the comparison
 in documented local-export mode. [Sandbox output](sandbox-attempt.txt)
 
 Bo Cowgill confirmed his review of this standalone result. This report
-records the local checks. Hosted verification is a separate run on
-the pinned public commit. The separate binary-encoding
+records the local checks. The [hosted preflight for `75fa3ed`](https://github.com/bocowgill/qparity-gate-depth/actions/runs/51968753682)
+failed during canonical Challenge compilation because it imported a
+module from the development. This candidate includes the corresponding
+definitions in the Challenge itself. Its hosted preflight is pending.
+The separate binary-encoding
 estimate from the W005 paper is outside this comparison.
 
 ## Handoff
